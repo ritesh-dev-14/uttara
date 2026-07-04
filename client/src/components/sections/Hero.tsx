@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { fadeUpVariants, blurRevealVariants } from "@/lib/animations";
 import { useEffect, useState } from "react";
-import heroImg from "../../lib/heroImg.png";
+import heroImg from "../../lib/heroImg2.png";
 
 export default function Hero() {
   const [rotateX, setRotateX] = useState(0);
